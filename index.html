@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Validación</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <form id="form">
+    <h1 id="form-title">Validación</h1>
+
+    
+    <div class="input-div">
+      <input class="form-input" type="text" id="username" placeholder="Nombre de usuario" autocomplete="off">
+      <p class="information">Debe incluir 1 número y 1 letra. Máximo 16 caracteres</p>
+    </div>
+
+   
+    <div class="input-div">
+      <input class="form-input" type="email" id="email" placeholder="Correo electrónico" autocomplete="off">
+      <p class="information">Debe ser un correo válido</p>
+    </div>
+
+    
+    <div class="input-div">
+      <select class="form-input" id="countries">
+        <option value="" disabled selected>Selecciona un país</option>
+        <option value="54">Argentina</option>
+        <option value="591">Bolivia</option>
+        <option value="55">Brasil</option>
+        <option value="56">Chile</option>
+        <option value="57">Colombia</option>
+        <option value="506">Costa Rica</option>
+        <option value="53">Cuba</option>
+        <option value="593">Ecuador</option>
+        <option value="503">El Salvador</option>
+        <option value="34">España</option>
+        <option value="1">Estados Unidos</option>
+        <option value="502">Guatemala</option>
+        <option value="504">Honduras</option>
+        <option value="52">México</option>
+        <option value="505">Nicaragua</option>
+        <option value="507">Panamá</option>
+        <option value="595">Paraguay</option>
+        <option value="51">Perú</option>
+        <option value="1">Puerto Rico</option>
+        <option value="1">República Dominicana</option>
+        <option value="598">Uruguay</option>
+        <option value="58">Venezuela</option>
+      </select>
+    </div>
+
+    <!-- Teléfono con código dinámico -->
+    <div class="input-div">
+      <div id="phone-container">
+        <span id="phone-code">+##</span>
+        <input class="form-input" type="tel" id="phone" placeholder="Número telefónico" autocomplete="off">
+      </div>
+      <p class="information">Debe ser un número telefónico válido (ej. 4121234567)</p>
+    </div>
+
+    
+    <div class="input-div">
+      <input class="form-input" type="password" id="password" placeholder="Contraseña">
+      <p class="information">Debe tener al menos 1 letra, 1 número y mínimo 6 caracteres</p>
+    </div>
+
+    
+    <div class="input-div">
+      <input class="form-input" type="password" id="confirm-password" placeholder="Confirmar contraseña">
+      <p class="information">Las contraseñas deben coincidir</p>
+    </div>
+
+    <button id="form-btn" type="submit" disabled>Registrar</button>
+  </form>
+
+  <script src="index.js"></script>
+</body>
+</html>
